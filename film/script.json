@@ -1,0 +1,275 @@
+{
+  "title": "Mantapa product film",
+  "language": "en-IN",
+  "voice": {
+    "provider": "Manus native voice output",
+    "settings": "One 48 kHz WAV per chapter; warm, confident Indian-English delivery at approximately 140 words per minute.",
+    "pronunciation": {
+      "Mantapa": "mun-ta-pa",
+      "muhurtham": "moo-hur-thum",
+      "Hassan": "has-san"
+    }
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "kind": "intro",
+      "counter": "01 / 08",
+      "eyebrow": "BOOKINGS FOR HALLS AND MANTAPAS",
+      "headline": "Every date, advance and invoice in one calendar.",
+      "subline": "A calmer way to run the venue diary.",
+      "chips": [
+        "Holds that expire on their own",
+        "Advances on record",
+        "GST documents ready"
+      ],
+      "route": "/app/calendar",
+      "screenAsset": "assets/screens/01-calendar.png",
+      "highlight": {
+        "title": "14 Feb morning: pencilled in",
+        "subline": "Releases itself in 48 hours"
+      },
+      "narrationBeats": [
+        {
+          "id": "01-a",
+          "text": "Welcome to Mantapa. Every hall, every date and every advance, in one calendar that never promises the same muhurtham twice.",
+          "onScreen": "headline"
+        },
+        {
+          "id": "01-b",
+          "text": "See holds, bookings and muhurtham markers together before the next family calls.",
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "kind": "feature",
+      "counter": "02 / 08",
+      "eyebrow": "ONE CALENDAR",
+      "headline": "Every hall, date and slot at a glance",
+      "bullets": [
+        "Month, week and year views",
+        "Muhurtham days marked clearly",
+        "One active occupancy per slot"
+      ],
+      "highlight": {
+        "title": "No double bookings, ever",
+        "subline": "The calendar is the source of truth."
+      },
+      "route": "/app/calendar",
+      "screenAsset": "assets/screens/02-calendar-views.png",
+      "narrationBeats": [
+        {
+          "id": "02-a",
+          "text": "Calendar brings every hall, date and slot into month, week and year views.",
+          "onScreen": "headline"
+        },
+        {
+          "id": "02-b",
+          "text": "Muhurtham days are marked, occupancy is labelled, and a slot cannot take a second active promise.",
+          "onScreen": "bullets"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "kind": "feature",
+      "counter": "03 / 08",
+      "eyebrow": "HOLDS THAT LET GO",
+      "headline": "Pencil it in. It lets go on time.",
+      "bullets": [
+        "Hold countdowns stay visible",
+        "Second holds show the conflict",
+        "Waitlist offers the next release"
+      ],
+      "highlight": {
+        "title": "The waitlist gets the next offer",
+        "subline": "No forgotten pencil marks."
+      },
+      "route": "/app/holds",
+      "screenAsset": "assets/screens/03-holds.png",
+      "narrationBeats": [
+        {
+          "id": "03-a",
+          "text": "When a family needs time, pencil the hall and slot in with a visible countdown.",
+          "onScreen": "headline"
+        },
+        {
+          "id": "03-b",
+          "text": "A second request shows the conflict; when a hold expires, the next waitlisted family gets the offer.",
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "kind": "feature",
+      "counter": "04 / 08",
+      "eyebrow": "ANSWERS ON WHATSAPP",
+      "headline": "\"Is 14 February free?\" answered in seconds",
+      "bullets": [
+        "Live calendar facts in every answer",
+        "Holds wait for staff approval",
+        "Hand off to a person"
+      ],
+      "highlight": {
+        "title": "Straight from the live calendar",
+        "subline": "No guessed availability."
+      },
+      "route": "/app/inbox",
+      "screenAsset": "assets/screens/04-inbox-whatsapp.png",
+      "narrationBeats": [
+        {
+          "id": "04-a",
+          "text": "A WhatsApp question becomes an enquiry, with availability and rate bands from the live calendar.",
+          "onScreen": "headline"
+        },
+        {
+          "id": "04-b",
+          "text": "The reply can offer a hold for staff approval, or hand off to a person.",
+          "onScreen": "bullets"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "kind": "feature",
+      "counter": "05 / 08",
+      "eyebrow": "QUOTES FAMILIES ACCEPT",
+      "headline": "A quote in minutes, accepted on the phone",
+      "bullets": [
+        "Rate card lines start the quote",
+        "Family accepts in its portal",
+        "Signature locks the version"
+      ],
+      "highlight": {
+        "title": "Discounts approved by the manager",
+        "subline": "Clear versions, one accepted quote."
+      },
+      "route": "/app/quotes/demo",
+      "screenAsset": "assets/screens/05-quote-portal.png",
+      "narrationBeats": [
+        {
+          "id": "05-a",
+          "text": "Build a quote from the rate card, catering and decor, then send it to the family's portal.",
+          "onScreen": "headline"
+        },
+        {
+          "id": "05-b",
+          "text": "A discount above the desk limit waits for manager approval; the family's name and signature lock the version.",
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "kind": "feature",
+      "counter": "06 / 08",
+      "eyebrow": "ADVANCES ON RECORD",
+      "headline": "Every advance verified and receipted",
+      "bullets": [
+        "Record UPI and its UTR",
+        "Accountant verifies the advance",
+        "Receipt voucher follows"
+      ],
+      "highlight": {
+        "title": "GST vouchers and invoices ready",
+        "subline": "The date inks only after verification."
+      },
+      "route": "/app/payments",
+      "screenAsset": "assets/screens/06-payment-documents.png",
+      "narrationBeats": [
+        {
+          "id": "06-a",
+          "text": "When an advance reaches the venue's own account, staff record its mode and UTR; Mantapa never moves money.",
+          "onScreen": "bullets"
+        },
+        {
+          "id": "06-b",
+          "text": "The accountant verifies it, a receipt voucher follows, and the held date becomes an inked booking.",
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "kind": "feature",
+      "counter": "07 / 08",
+      "eyebrow": "VENDORS TOGETHER",
+      "headline": "Caterers, decor and photos in one place",
+      "bullets": [
+        "Send vendor requests",
+        "Track shares on the ledger",
+        "Statement marks outside payment"
+      ],
+      "highlight": {
+        "title": "Shares and commission on the ledger",
+        "subline": "A record, not a payment gateway."
+      },
+      "route": "/app/vendors",
+      "screenAsset": "assets/screens/07-vendors-ledger.png",
+      "narrationBeats": [
+        {
+          "id": "07-a",
+          "text": "Invite caterers, decor teams and photographers from the event workspace; each vendor can accept the request.",
+          "onScreen": "headline"
+        },
+        {
+          "id": "07-b",
+          "text": "Shares and commission stay on a ledger and statement; vendor payments remain outside the system.",
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "kind": "feature",
+      "counter": "08 / 08",
+      "eyebrow": "EVENT DAY AND REPORTS",
+      "headline": "Event day runs to the minute",
+      "bullets": [
+        "Run sheet and checklists",
+        "Deposit settlement with damage note",
+        "Occupancy, dues and reports"
+      ],
+      "highlight": {
+        "title": "Occupancy and dues at a glance",
+        "subline": "Close the event with a record."
+      },
+      "route": "/app/reports",
+      "screenAsset": "assets/screens/08-event-reports.png",
+      "narrationBeats": [
+        {
+          "id": "08-a",
+          "text": "On event day, the run sheet, checklists and readings keep the team aligned.",
+          "onScreen": "headline"
+        },
+        {
+          "id": "08-b",
+          "text": "Finish with deposit settlement, the final invoice, and reports for occupancy, dues and collections.",
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "kind": "outro",
+      "counter": "",
+      "headline": "Every date promised once. Every rupee on record.",
+      "route": "",
+      "narrationBeats": [
+        {
+          "id": "09-a",
+          "text": "Designed and developed by MyDesignNexus.",
+          "onScreen": "credit"
+        },
+        {
+          "id": "09-b",
+          "text": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+          "onScreen": "contact"
+        }
+      ]
+    }
+  ]
+}

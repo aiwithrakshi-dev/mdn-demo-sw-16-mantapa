@@ -1,0 +1,65 @@
+{
+  "measuredAt": "2026-12-04T15:22:59.092Z",
+  "scope": "Focused live range/role/step-up negatives. Only sign-ins, proof creation and logouts write auth records; no financial or booking mutations.",
+  "rows": [
+    {
+      "name": "complete scoped month",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "calendar response contains no family identities",
+      "passed": true
+    },
+    {
+      "name": "vendor full-venue calendar denied",
+      "passed": true,
+      "status": 403
+    },
+    {
+      "name": "other venue hall IDs disjoint",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "invalid day refused",
+      "passed": true,
+      "status": 400
+    },
+    {
+      "name": "reversed range refused",
+      "passed": true,
+      "status": 400
+    },
+    {
+      "name": "oversized range refused",
+      "passed": true,
+      "status": 400
+    },
+    {
+      "name": "incorrect step-up password denied",
+      "passed": true,
+      "status": 401
+    },
+    {
+      "name": "incorrect proof password does not revoke valid session",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "correct action proof issued",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "wrong-action proof refused before mutation",
+      "passed": true,
+      "status": 428
+    },
+    {
+      "name": "other-session proof refused before mutation",
+      "passed": true,
+      "status": 428
+    }
+  ]
+}

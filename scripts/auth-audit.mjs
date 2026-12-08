@@ -1,0 +1,9 @@
+/*! Mantapa · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+import fs from 'node:fs/promises';
+const root='http://localhost:3000/api/v1';
+for(let attempt=0;attempt<60;attempt++){try{const health=await fetch('http://localhost:3000/api/health');if(health.ok)break;}catch{}if(attempt===59)throw Error('Runtime never became ready');if(attempt%10===0)console.log('Waiting for runtime readiness');await new Promise(r=>setTimeout(r,2000));}
+
+const accounts=['owner@kavericonvention.demo','manager@kavericonvention.demo','desk@kavericonvention.demo','accounts@kavericonvention.demo','orders@annapurnacaterers.demo','owner@gokulamantapa.demo','admin@mantapa.demo'];
+const results=[];
+for(const email of accounts){const r=await fetch(root+'/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password:'Demo@12345'})});const user=await r.json();const row={email,loginStatus:r.status,role:user.role,venueId:user.venueId};if(r.ok){const headers={Authorization:'Bearer '+user.token};const paths=user.role==='vendor'?['/vendor/bootstrap','/vendor/statement','/bootstrap']:user.role==='admin'?['/admin/bootstrap','/bootstrap']:['/bootstrap','/enquiries','/reports'];row.endpoints=[];for(const path of paths){const res=await fetch(root+path,{headers});const contentType=res.headers.get('content-type')||'';const data=contentType.includes('json')?await res.json():{media:contentType};row.endpoints.push({path,status:res.status,venueId:data.venue?.id,rows:Array.isArray(data)?data.length:undefined,error:data.error?.code});}await fetch(root+'/auth/logout',{method:'POST',headers});}results.push(row);}
+await fs.writeFile('docs/AUTH_AUDIT.json',JSON.stringify({measuredAt:new Date().toISOString(),results},null,2));console.log(JSON.stringify(results,null,2));if(results.some(r=>r.loginStatus!==200))process.exitCode=1;

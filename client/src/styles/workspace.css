@@ -1,0 +1,31 @@
+/*! Mantapa · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+/* Connected staff controls · event records, waitlist, vendor ledger and accounting */
+.ws-waitlist-card { margin-top: 20px; }
+.ws-waitlist-form { background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 13px; margin-bottom: 15px; }
+.ws-waitlist-list, .ws-event-records, .ws-vendor-ledger-list { display: grid; gap: 0; }
+.ws-waitlist-row, .ws-event-record { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 14px; border-top: 1px solid var(--line); padding: 13px 0; }
+.ws-waitlist-row b, .ws-waitlist-row small, .ws-event-record small, .ws-event-record p { display: block; }
+.ws-waitlist-row b { font-size: 12px; }
+.ws-waitlist-row small, .ws-event-record small { color: var(--ink-2); font-size: 10px; margin-top: 4px; }
+.ws-waitlist-state { display: grid; gap: 4px; justify-items: end; }
+.ws-waitlist-state small { display: inline-flex; align-items: center; gap: 4px; color: var(--hold); }
+.ws-event-record { grid-template-columns: 150px minmax(0, 1fr) auto; }
+.ws-event-record p { margin: 0; color: var(--ink-2); font-size: 12px; line-height: 1.45; }
+.ws-event-record > b { font-variant-numeric: tabular-nums; }
+.ws-event-records .ws-status { width: max-content; }
+.ws-dialog-wide { width: min(760px, 100%); max-height: min(90vh, 860px); overflow: auto; }
+.ws-vendor-actions { display: grid; gap: 14px; margin-bottom: 15px; }
+.ws-vendor-request-form, .ws-ledger-form, .ws-accounting-form, .ws-cancel-form { border: 1px solid var(--line); border-radius: 6px; padding: 13px; background: var(--surface-2); }
+.ws-vendor-request-form > strong, .ws-ledger-form > strong, .ws-accounting-form > strong, .ws-cancel-form > strong { font-size: 12px; }
+.ws-ledger-form, .ws-accounting-form, .ws-cancel-form { margin-top: 14px; }
+.ws-cancel-form { border-color: #edc7bd; background: #fff8f5; }
+.ws-document-download { display: inline-grid; gap: 4px; }
+.ws-document-download .ws-form-error { padding: 5px; }
+.ws-row-actions { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+
+@media (max-width: 780px) {
+  .ws-waitlist-row, .ws-event-record { grid-template-columns: 1fr; gap: 8px; }
+  .ws-waitlist-state { justify-items: start; }
+  .ws-waitlist-row .ws-row-actions { justify-content: flex-start; }
+  .ws-event-record > b { justify-self: start; }
+}

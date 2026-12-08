@@ -1,0 +1,114 @@
+{
+  "source": "audio/narration_transcription_20261204_141133.json",
+  "rawWER": 0.09252669039145907,
+  "rows": [
+    {
+      "id": "01-a",
+      "firstWord": "Welcome",
+      "actualStart": 0.36,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "01-b",
+      "firstWord": "See",
+      "actualStart": 8.84,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "02-a",
+      "firstWord": "Calendar",
+      "actualStart": 14.58,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "02-b",
+      "firstWord": "days",
+      "actualStart": 21.1,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "03-a",
+      "firstWord": "When",
+      "actualStart": 27.68,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "03-b",
+      "firstWord": "A",
+      "actualStart": 32.84,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "04-a",
+      "firstWord": "A",
+      "actualStart": 40.2,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "04-b",
+      "firstWord": "The",
+      "actualStart": 46.52,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "05-a",
+      "firstWord": "Build",
+      "actualStart": 51.6,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "05-b",
+      "firstWord": "A",
+      "actualStart": 56.86,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "06-a",
+      "firstWord": "When",
+      "actualStart": 64.459,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "06-b",
+      "firstWord": "The",
+      "actualStart": 72.2,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "07-a",
+      "firstWord": "Invite",
+      "actualStart": 79.6,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "07-b",
+      "firstWord": "Shares",
+      "actualStart": 86.16,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "08-a",
+      "firstWord": "On",
+      "actualStart": 92.2,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "08-b",
+      "firstWord": "Finish",
+      "actualStart": 96.96,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "09-a",
+      "firstWord": "Designed",
+      "actualStart": 104,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    },
+    {
+      "id": "09-b",
+      "firstWord": "Contact",
+      "actualStart": 107.4,
+      "status": "TIMESTAMP MEASURED; PICTURE NOT VERIFIED"
+    }
+  ]
+}

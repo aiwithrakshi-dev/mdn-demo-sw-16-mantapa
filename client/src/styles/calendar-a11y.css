@@ -1,0 +1,24 @@
+/*! Mantapa · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+.mantapa-calendar:not(.compact) .calendar-chip {
+  min-width: 0;
+  min-height: var(--space-5);
+  font-size: var(--text-label);
+  line-height: 1.35;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.mantapa-calendar .calendar-cell:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+.mantapa-calendar.compact .calendar-cell small {
+  font-size: var(--text-label);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .mantapa-calendar .calendar-cell { min-height: 44px; }
+}

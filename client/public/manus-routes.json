@@ -1,0 +1,148 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Mantapa "
+    },
+    {
+      "path": "/login",
+      "title": "Mantapa login"
+    },
+    {
+      "path": "/vendor",
+      "title": "Mantapa vendor"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Mantapa forgot-password"
+    },
+    {
+      "path": "/reset-password/:token",
+      "title": "Mantapa :token"
+    },
+    {
+      "path": "/invite/:token",
+      "title": "Mantapa :token"
+    },
+    {
+      "path": "/app",
+      "title": "Mantapa app"
+    },
+    {
+      "path": "/app/calendar",
+      "title": "Mantapa calendar"
+    },
+    {
+      "path": "/app/calendar/:date",
+      "title": "Mantapa :date"
+    },
+    {
+      "path": "/app/enquiries",
+      "title": "Mantapa enquiries"
+    },
+    {
+      "path": "/app/enquiries/:id",
+      "title": "Mantapa :id"
+    },
+    {
+      "path": "/app/holds",
+      "title": "Mantapa holds"
+    },
+    {
+      "path": "/app/quotes/:id",
+      "title": "Mantapa :id"
+    },
+    {
+      "path": "/app/bookings",
+      "title": "Mantapa bookings"
+    },
+    {
+      "path": "/app/bookings/:id",
+      "title": "Mantapa :id"
+    },
+    {
+      "path": "/app/payments",
+      "title": "Mantapa payments"
+    },
+    {
+      "path": "/app/documents",
+      "title": "Mantapa documents"
+    },
+    {
+      "path": "/app/vendors",
+      "title": "Mantapa vendors"
+    },
+    {
+      "path": "/app/vendors/:id",
+      "title": "Mantapa :id"
+    },
+    {
+      "path": "/app/inbox",
+      "title": "Mantapa inbox"
+    },
+    {
+      "path": "/app/reports",
+      "title": "Mantapa reports"
+    },
+    {
+      "path": "/app/settings",
+      "title": "Mantapa settings"
+    },
+    {
+      "path": "/app/activity",
+      "title": "Mantapa activity"
+    },
+    {
+      "path": "/app/design-system",
+      "title": "Mantapa design-system"
+    },
+    {
+      "path": "/app/about",
+      "title": "Mantapa about"
+    },
+    {
+      "path": "/admin",
+      "title": "Mantapa admin"
+    },
+    {
+      "path": "/admin/venues",
+      "title": "Mantapa venues"
+    },
+    {
+      "path": "/admin/plans",
+      "title": "Mantapa plans"
+    },
+    {
+      "path": "/admin/watermark",
+      "title": "Mantapa watermark"
+    },
+    {
+      "path": "/admin/system",
+      "title": "Mantapa system"
+    },
+    {
+      "path": "/p/:token",
+      "title": "Mantapa :token"
+    },
+    {
+      "path": "/vendor/app",
+      "title": "Mantapa app"
+    },
+    {
+      "path": "/v/:slug",
+      "title": "Mantapa :slug"
+    },
+    {
+      "path": "/guides",
+      "title": "Mantapa guides"
+    },
+    {
+      "path": "/privacy",
+      "title": "Mantapa privacy"
+    },
+    {
+      "path": "/terms",
+      "title": "Mantapa terms"
+    }
+  ]
+}

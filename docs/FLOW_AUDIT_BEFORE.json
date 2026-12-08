@@ -1,0 +1,190 @@
+{
+  "measuredAt": "2026-12-04T14:41:15.981Z",
+  "fixtures": {
+    "enquiryId": 60001,
+    "holdId": 30001,
+    "quoteId": 60001,
+    "portalPath": "/p/97d4fd0bec2894c629be2cce4732688474c970f2d2f7fe1cf9cb62c138387874",
+    "paymentId": 60001,
+    "bookingId": 60001
+  },
+  "rows": [
+    {
+      "name": "login owner@kavericonvention.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "login accounts@kavericonvention.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "login owner@gokulamantapa.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "public enquiry persisted",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "20 real simultaneous hold attempts: exactly one winner",
+      "passed": true,
+      "statuses": [
+        201,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409
+      ],
+      "latenciesMs": [
+        10408,
+        6841,
+        7534,
+        6151,
+        16397,
+        19222,
+        17110,
+        17793,
+        18482,
+        9949,
+        9177,
+        8223,
+        11376,
+        13545,
+        10696,
+        12075,
+        12791,
+        14262,
+        14997,
+        15705
+      ]
+    },
+    {
+      "name": "Full-day conflicts with held morning",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "cross-venue hold references rejected",
+      "passed": true,
+      "status": 404
+    },
+    {
+      "name": "explicit configured test quote persists",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "unaccepted quote cannot be converted",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "quote sends private token",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "private family quote acceptance",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "accepted signature immutable",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "verified advance links a real booking",
+      "passed": true,
+      "status": 200,
+      "receiptFailure": {
+        "code": "ER_NO_REFERENCED_ROW_2",
+        "message": "Cannot add or update a child row: a foreign key constraint fails (`y7ax2dzoejrnjb35aelpex`.`mantapa_document_lines`, CONSTRAINT `fk_document_lines_document` FOREIGN KEY (`document_id`) REFERENCES `mantapa_documents` (`id`))"
+      }
+    },
+    {
+      "name": "receipt voucher persisted and stored",
+      "passed": false,
+      "receiptFailure": {
+        "code": "ER_NO_REFERENCED_ROW_2",
+        "message": "Cannot add or update a child row: a foreign key constraint fails (`y7ax2dzoejrnjb35aelpex`.`mantapa_document_lines`, CONSTRAINT `fk_document_lines_document` FOREIGN KEY (`document_id`) REFERENCES `mantapa_documents` (`id`))"
+      }
+    },
+    {
+      "name": "verification replay reuses booking and receipt",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "quote PDF renders",
+      "passed": true,
+      "status": 200,
+      "ms": 1501
+    },
+    {
+      "name": "tax_invoice numbered and stored",
+      "passed": false,
+      "status": 500,
+      "error": {
+        "code": "ER_NO_REFERENCED_ROW_2",
+        "message": "Cannot add or update a child row: a foreign key constraint fails (`y7ax2dzoejrnjb35aelpex`.`mantapa_document_lines`, CONSTRAINT `fk_document_lines_document` FOREIGN KEY (`document_id`) REFERENCES `mantapa_documents` (`id`))"
+      }
+    },
+    {
+      "name": "credit_note numbered and stored",
+      "passed": false,
+      "status": 500,
+      "error": {
+        "code": "ER_NO_REFERENCED_ROW_2",
+        "message": "Cannot add or update a child row: a foreign key constraint fails (`y7ax2dzoejrnjb35aelpex`.`mantapa_document_lines`, CONSTRAINT `fk_document_lines_document` FOREIGN KEY (`document_id`) REFERENCES `mantapa_documents` (`id`))"
+      }
+    },
+    {
+      "name": "bill_of_supply numbered and stored",
+      "passed": false,
+      "status": 500,
+      "error": {
+        "code": "ER_NO_REFERENCED_ROW_2",
+        "message": "Cannot add or update a child row: a foreign key constraint fails (`y7ax2dzoejrnjb35aelpex`.`mantapa_document_lines`, CONSTRAINT `fk_document_lines_document` FOREIGN KEY (`document_id`) REFERENCES `mantapa_documents` (`id`))"
+      }
+    },
+    {
+      "name": "append-only payment reversal and refund voucher",
+      "passed": false,
+      "status": 500,
+      "error": {
+        "code": "ER_NO_REFERENCED_ROW_2",
+        "message": "Cannot add or update a child row: a foreign key constraint fails (`y7ax2dzoejrnjb35aelpex`.`mantapa_document_lines`, CONSTRAINT `fk_document_lines_document` FOREIGN KEY (`document_id`) REFERENCES `mantapa_documents` (`id`))"
+      }
+    },
+    {
+      "name": "reports return real database arrays",
+      "passed": true,
+      "status": 200
+    }
+  ],
+  "notes": [
+    "Fictional audit records are retained in the shared managed database.",
+    "Explicit zero GST is a test fixture, not tax advice.",
+    "This does not prove every Section 5 flow or the full UI/state matrix."
+  ]
+}

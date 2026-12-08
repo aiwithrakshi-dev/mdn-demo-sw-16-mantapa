@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-12-04T15:03:33.692Z",
+  "dryRun": true,
+  "allowedVenueSlugs": [
+    "kaveri-convention-centre-demo",
+    "gokula-kalyana-mantapa-demo"
+  ],
+  "cap": 231,
+  "concurrency": 2,
+  "selected": 0,
+  "blockers": [
+    "MALFORMED_EXISTING_DOCUMENTS"
+  ],
+  "counts": {
+    "issued": 0,
+    "alreadyPresent": 0,
+    "blocked": 0,
+    "failed": 0,
+    "unresolved": 0
+  },
+  "latencyMs": {
+    "total": 1525,
+    "average": 0,
+    "max": 0
+  },
+  "rows": []
+}

@@ -1,0 +1,28 @@
+{
+  "measuredAt": "2026-12-04T14:27:50.464Z",
+  "narrowSeedLinkRepair": {
+    "fieldCount": 0,
+    "affectedRows": 0,
+    "insertId": 0,
+    "info": "(Rows matched: 0  Changed: 0  Warnings: 0",
+    "serverStatus": 2,
+    "warningStatus": 0,
+    "changedRows": 0
+  },
+  "counts": [
+    {
+      "bookings": 231,
+      "holds": 18,
+      "documents": 0,
+      "jobs": 32
+    }
+  ],
+  "duplicateActiveOccupancy": [],
+  "orphanedActiveHoldOccupancy": [],
+  "duplicateBookingsPerQuote": [],
+  "paymentDocumentCoverage": [
+    {
+      "verifiedPaymentsWithoutReceipt": 231
+    }
+  ]
+}

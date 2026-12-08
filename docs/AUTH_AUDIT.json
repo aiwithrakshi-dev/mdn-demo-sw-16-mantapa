@@ -1,0 +1,153 @@
+{
+  "measuredAt": "2026-12-04T14:48:26.508Z",
+  "results": [
+    {
+      "email": "owner@kavericonvention.demo",
+      "loginStatus": 200,
+      "role": "owner",
+      "venueId": 30001,
+      "endpoints": [
+        {
+          "path": "/bootstrap",
+          "status": 200,
+          "venueId": 30001
+        },
+        {
+          "path": "/enquiries",
+          "status": 200,
+          "rows": 100
+        },
+        {
+          "path": "/reports",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "email": "manager@kavericonvention.demo",
+      "loginStatus": 200,
+      "role": "manager",
+      "venueId": 30001,
+      "endpoints": [
+        {
+          "path": "/bootstrap",
+          "status": 200,
+          "venueId": 30001
+        },
+        {
+          "path": "/enquiries",
+          "status": 200,
+          "rows": 100
+        },
+        {
+          "path": "/reports",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "email": "desk@kavericonvention.demo",
+      "loginStatus": 200,
+      "role": "front desk",
+      "venueId": 30001,
+      "endpoints": [
+        {
+          "path": "/bootstrap",
+          "status": 200,
+          "venueId": 30001
+        },
+        {
+          "path": "/enquiries",
+          "status": 200,
+          "rows": 100
+        },
+        {
+          "path": "/reports",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "email": "accounts@kavericonvention.demo",
+      "loginStatus": 200,
+      "role": "accountant",
+      "venueId": 30001,
+      "endpoints": [
+        {
+          "path": "/bootstrap",
+          "status": 200,
+          "venueId": 30001
+        },
+        {
+          "path": "/enquiries",
+          "status": 200,
+          "rows": 100
+        },
+        {
+          "path": "/reports",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "email": "orders@annapurnacaterers.demo",
+      "loginStatus": 200,
+      "role": "vendor",
+      "venueId": 30001,
+      "endpoints": [
+        {
+          "path": "/vendor/bootstrap",
+          "status": 200
+        },
+        {
+          "path": "/vendor/statement",
+          "status": 200
+        },
+        {
+          "path": "/bootstrap",
+          "status": 403,
+          "error": "FORBIDDEN"
+        }
+      ]
+    },
+    {
+      "email": "owner@gokulamantapa.demo",
+      "loginStatus": 200,
+      "role": "owner",
+      "venueId": 30002,
+      "endpoints": [
+        {
+          "path": "/bootstrap",
+          "status": 200,
+          "venueId": 30002
+        },
+        {
+          "path": "/enquiries",
+          "status": 200,
+          "rows": 0
+        },
+        {
+          "path": "/reports",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "email": "admin@mantapa.demo",
+      "loginStatus": 200,
+      "role": "admin",
+      "venueId": null,
+      "endpoints": [
+        {
+          "path": "/admin/bootstrap",
+          "status": 200
+        },
+        {
+          "path": "/bootstrap",
+          "status": 403,
+          "error": "FORBIDDEN"
+        }
+      ]
+    }
+  ]
+}

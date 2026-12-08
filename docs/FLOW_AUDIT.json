@@ -1,0 +1,229 @@
+{
+  "measuredAt": "2026-12-04T15:21:29.727Z",
+  "fixtures": {
+    "tag": "20261204151911",
+    "enquiryId": 150001,
+    "holdId": 120001,
+    "quoteId": 150001,
+    "portalPath": "/p/6402a83ef96aa63038455e90be3848bc4ce563ff031a43121f838fe93677b094",
+    "paymentId": 150001,
+    "bookingId": 150001,
+    "receiptId": 120001
+  },
+  "rows": [
+    {
+      "name": "login owner@kavericonvention.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "login accounts@kavericonvention.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "login owner@gokulamantapa.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "public enquiry persisted",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "20 real simultaneous hold attempts: exactly one winner",
+      "passed": true,
+      "statuses": [
+        409,
+        409,
+        409,
+        409,
+        409,
+        201,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409
+      ],
+      "latenciesMs": [
+        6120,
+        17076,
+        18429,
+        17749,
+        6794,
+        11325,
+        8157,
+        7468,
+        8820,
+        9531,
+        10225,
+        10927,
+        12995,
+        11608,
+        13670,
+        12316,
+        14344,
+        15698,
+        15034,
+        16416
+      ]
+    },
+    {
+      "name": "payment recording requires stable key",
+      "passed": true,
+      "status": 400
+    },
+    {
+      "name": "Full-day conflicts with held morning",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "cross-venue hold references rejected",
+      "passed": true,
+      "status": 404
+    },
+    {
+      "name": "explicit fictional QA quote persists",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "verification without password confirmation denied",
+      "passed": true,
+      "status": 428
+    },
+    {
+      "name": "unaccepted quote cannot be converted",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "same-key money recording reuses payment",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "changed money payload under same key is rejected",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "quote sends private token",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "private family quote acceptance",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "accepted signature immutable",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "verified advance links a real booking",
+      "passed": true,
+      "status": 200,
+      "receiptFailure": null
+    },
+    {
+      "name": "receipt voucher persisted and stored",
+      "passed": true,
+      "receiptId": 120001,
+      "receiptFailure": null
+    },
+    {
+      "name": "persisted receipt has valid FY and number",
+      "passed": true,
+      "status": 200,
+      "number": "RV/26-27/0001",
+      "financialYear": "2026-27"
+    },
+    {
+      "name": "receipt FY follows issue date not future event",
+      "passed": true,
+      "expectedIssueDate": "2026-12-04"
+    },
+    {
+      "name": "verification replay reuses booking and receipt",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "quote PDF renders",
+      "passed": true,
+      "status": 200,
+      "ms": 1450
+    },
+    {
+      "name": "receipt private PDF downloads",
+      "passed": true,
+      "status": 200,
+      "ms": 3411
+    },
+    {
+      "name": "family-scoped receipt PDF",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "other family token cannot get receipt",
+      "passed": true,
+      "status": 404
+    },
+    {
+      "name": "other venue cannot get receipt",
+      "passed": true,
+      "status": 404
+    },
+    {
+      "name": "tax_invoice numbered and stored",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "credit_note numbered and stored",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "bill_of_supply numbered and stored",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "append-only payment reversal and refund voucher",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "persisted receipt PDF has DEMO readable wording and one footer",
+      "passed": true,
+      "pdfText": "Mantapa                                                                                      Receipt voucher\n\nDEMO · Fictional sample document\nKaveri Convention Centre (demo)\nHassan, India\nDocument no: RV/26-27/0001\nFinancial year: 2026-27\nPlace of supply: KA\n\n\n\nDescription                                                                  Taxable         Tax                  Total\n\nAdvance received                                                             ₹500.00        ₹0.00               ₹500.00\n\n                                                                            Taxable value                       ₹500.00\n                                                                            Total                            ₹500.00\n\nAmount in words: five hundred rupees only\nPrepared from venue settings. Confirm tax treatment with your accountant.\n\n\n\n                                                                                                    Authorised signatory\n\n\n\n\nMantapa · Design & developed by mydesignnexus                                                                     Page 1\n\f"
+    },
+    {
+      "name": "reports return real database arrays",
+      "passed": true,
+      "status": 200
+    }
+  ],
+  "notes": [
+    "Fictional audit records are retained in the shared managed database.",
+    "Explicit zero GST is a test fixture, not tax advice.",
+    "This does not prove every Section 5 flow or the full UI/state matrix."
+  ]
+}

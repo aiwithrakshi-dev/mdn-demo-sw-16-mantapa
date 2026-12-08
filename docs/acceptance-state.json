@@ -1,0 +1,8 @@
+{
+  "uiAccepted": false,
+  "featureAccepted": false,
+  "filmAccepted": false,
+  "deployedAccepted": false,
+  "reason": "Open UI/state/role/manual/performance, feature execution, financial numbering/reconciliation and film sync gates. No live publication.",
+  "evidence": ["UI_AUDIT_REPORT.md", "CURRENT_GATES.md", "FLOW_AUDIT.json"]
+}

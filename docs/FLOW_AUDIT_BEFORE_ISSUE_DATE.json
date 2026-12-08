@@ -1,0 +1,209 @@
+{
+  "measuredAt": "2026-12-04T15:08:28.901Z",
+  "fixtures": {
+    "tag": "20261204150628",
+    "enquiryId": 120001,
+    "holdId": 90001,
+    "quoteId": 120001,
+    "portalPath": "/p/b1c172bb3ca561c4c7424f597dd59ffadac5e3b1bbb29b1453690084ef891b3a",
+    "paymentId": 120001,
+    "bookingId": 120001,
+    "receiptId": 90001
+  },
+  "rows": [
+    {
+      "name": "login owner@kavericonvention.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "login accounts@kavericonvention.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "login owner@gokulamantapa.demo",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "public enquiry persisted",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "20 real simultaneous hold attempts: exactly one winner",
+      "passed": true,
+      "statuses": [
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        201,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409,
+        409
+      ],
+      "latenciesMs": [
+        6945,
+        6248,
+        17256,
+        15890,
+        14550,
+        15228,
+        13877,
+        17935,
+        18604,
+        16563,
+        8295,
+        12732,
+        7618,
+        8986,
+        9786,
+        11849,
+        10469,
+        11174,
+        12513,
+        13189
+      ]
+    },
+    {
+      "name": "Full-day conflicts with held morning",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "cross-venue hold references rejected",
+      "passed": true,
+      "status": 404
+    },
+    {
+      "name": "explicit fictional QA quote persists",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "unaccepted quote cannot be converted",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "same-key money recording reuses payment",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "changed money payload under same key is rejected",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "quote sends private token",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "private family quote acceptance",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "accepted signature immutable",
+      "passed": true,
+      "status": 409
+    },
+    {
+      "name": "verified advance links a real booking",
+      "passed": true,
+      "status": 200,
+      "receiptFailure": null
+    },
+    {
+      "name": "receipt voucher persisted and stored",
+      "passed": true,
+      "receiptId": 90001,
+      "receiptFailure": null
+    },
+    {
+      "name": "persisted receipt has valid FY and number",
+      "passed": true,
+      "status": 200,
+      "number": "RV/28-29/0001",
+      "financialYear": "2028-29"
+    },
+    {
+      "name": "verification replay reuses booking and receipt",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "quote PDF renders",
+      "passed": true,
+      "status": 200,
+      "ms": 1366
+    },
+    {
+      "name": "receipt private PDF downloads",
+      "passed": true,
+      "status": 200,
+      "ms": 3508
+    },
+    {
+      "name": "family-scoped receipt PDF",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "other family token cannot get receipt",
+      "passed": true,
+      "status": 404
+    },
+    {
+      "name": "other venue cannot get receipt",
+      "passed": true,
+      "status": 404
+    },
+    {
+      "name": "tax_invoice numbered and stored",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "credit_note numbered and stored",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "bill_of_supply numbered and stored",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "append-only payment reversal and refund voucher",
+      "passed": true,
+      "status": 201
+    },
+    {
+      "name": "reports return real database arrays",
+      "passed": true,
+      "status": 200
+    }
+  ],
+  "notes": [
+    "Fictional audit records are retained in the shared managed database.",
+    "Explicit zero GST is a test fixture, not tax advice.",
+    "This does not prove every Section 5 flow or the full UI/state matrix."
+  ]
+}

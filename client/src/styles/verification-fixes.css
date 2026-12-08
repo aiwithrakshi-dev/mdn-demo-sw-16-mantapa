@@ -1,0 +1,18 @@
+/*! Mantapa · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+/* Measured 238-capture failures: marigold is a marker, never small body text. */
+.ws-app .ws-legend-note,
+.ws-app .ws-avatar.marigold { color: var(--ink-2); }
+.ws-app .ws-countdown { color: var(--hold); font-size: var(--text-label); }
+.ws-app .ws-status.hold { color: var(--hold); border-color: var(--hold); background: var(--hold-soft); }
+.ws-app .ws-status.hold .ws-status-dot { background: var(--hold); }
+.mantapa-calendar .calendar-chip.blocked,
+.ws-design-slots .calendar-chip.blocked { color: var(--ink-2); }
+.ws-app input, .ws-app select, .portal-page input, .portal-page select, .public-page input, .public-page select { min-width: 0; }
+@media(max-width: 760px) {
+ .ws-app button, .ws-app .ws-text-link, .ws-app input:not([type="checkbox"]), .ws-app select, .public-page button, .public-page .public-staff-link, .portal-page button { min-height: 44px; }
+ .ws-app .ws-icon-button, .ws-app .ws-mobile-menu, .mantapa-calendar .calendar-month-head button { min-width: 44px; min-height: 44px; }
+ .ws-app .ws-top-actions > .ws-button, .ws-app .ws-page-header .ws-mobile-menu { display: none; }
+ .ws-app .ws-topbar { gap: var(--space-2); }
+}
+
+.ws-app .ws-table-wrap { max-width: 100%; min-width: 0; overflow-x: auto; }

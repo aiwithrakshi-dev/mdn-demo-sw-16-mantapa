@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "fps": 30,
+  "gapSeconds": 0.65,
+  "estimated": true,
+  "audio": {
+    "sampleRate": 48000,
+    "sources": [
+      "audio/01.wav",
+      "audio/02.wav",
+      "audio/03.wav",
+      "audio/04.wav",
+      "audio/05.wav",
+      "audio/06.wav",
+      "audio/07.wav",
+      "audio/08.wav",
+      "audio/09.wav"
+    ]
+  },
+  "missingAudio": [],
+  "duration": 101.949606,
+  "chapters": [
+    {
+      "id": "01",
+      "kind": "intro",
+      "counter": "01 / 08",
+      "route": "/app/calendar",
+      "start": 0,
+      "end": 11.142438,
+      "audioStart": 0,
+      "audioDuration": 11.142438,
+      "beats": [
+        {
+          "id": "01-a",
+          "text": "Welcome to Mantapa. Every hall, every date and every advance, in one calendar that never promises the same muhurtham twice.",
+          "start": 0,
+          "end": 5.571219,
+          "estimated": true,
+          "onScreen": "headline"
+        },
+        {
+          "id": "01-b",
+          "text": "See holds, bookings and muhurtham markers together before the next family calls.",
+          "start": 5.571219,
+          "end": 11.142438,
+          "estimated": true,
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "kind": "feature",
+      "counter": "02 / 08",
+      "route": "/app/calendar",
+      "start": 11.792438,
+      "end": 21.890271,
+      "audioStart": 11.792438,
+      "audioDuration": 10.097833,
+      "beats": [
+        {
+          "id": "02-a",
+          "text": "Calendar brings every hall, date and slot into month, week and year views.",
+          "start": 11.792438,
+          "end": 16.8413545,
+          "estimated": true,
+          "onScreen": "headline"
+        },
+        {
+          "id": "02-b",
+          "text": "Muhurtham days are marked, occupancy is labelled, and a slot cannot take a second active promise.",
+          "start": 16.8413545,
+          "end": 21.890271,
+          "estimated": true,
+          "onScreen": "bullets"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "kind": "feature",
+      "counter": "03 / 08",
+      "route": "/app/holds",
+      "start": 22.540270999999997,
+      "end": 33.682708999999996,
+      "audioStart": 22.540270999999997,
+      "audioDuration": 11.142438,
+      "beats": [
+        {
+          "id": "03-a",
+          "text": "When a family needs time, pencil the hall and slot in with a visible countdown.",
+          "start": 22.540270999999997,
+          "end": 28.111489999999996,
+          "estimated": true,
+          "onScreen": "headline"
+        },
+        {
+          "id": "03-b",
+          "text": "A second request shows the conflict; when a hold expires, the next waitlisted family gets the offer.",
+          "start": 28.111489999999996,
+          "end": 33.682708999999996,
+          "estimated": true,
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "kind": "feature",
+      "counter": "04 / 08",
+      "route": "/app/inbox",
+      "start": 34.332708999999994,
+      "end": 44.77875099999999,
+      "audioStart": 34.332708999999994,
+      "audioDuration": 10.446042,
+      "beats": [
+        {
+          "id": "04-a",
+          "text": "A WhatsApp question becomes an enquiry, with availability and rate bands from the live calendar.",
+          "start": 34.332708999999994,
+          "end": 39.55573,
+          "estimated": true,
+          "onScreen": "headline"
+        },
+        {
+          "id": "04-b",
+          "text": "The reply can offer a hold for staff approval, or hand off to a person.",
+          "start": 39.55573,
+          "end": 44.77875099999999,
+          "estimated": true,
+          "onScreen": "bullets"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "kind": "feature",
+      "counter": "05 / 08",
+      "route": "/app/quotes/demo",
+      "start": 45.42875099999999,
+      "end": 57.61579299999999,
+      "audioStart": 45.42875099999999,
+      "audioDuration": 12.187042,
+      "beats": [
+        {
+          "id": "05-a",
+          "text": "Build a quote from the rate card, catering and decor, then send it to the family's portal.",
+          "start": 45.42875099999999,
+          "end": 51.522271999999994,
+          "estimated": true,
+          "onScreen": "headline"
+        },
+        {
+          "id": "05-b",
+          "text": "A discount above the desk limit waits for manager approval; the family's name and signature lock the version.",
+          "start": 51.522271999999994,
+          "end": 57.61579299999999,
+          "estimated": true,
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "kind": "feature",
+      "counter": "06 / 08",
+      "route": "/app/payments",
+      "start": 58.26579299999999,
+      "end": 70.10464699999999,
+      "audioStart": 58.26579299999999,
+      "audioDuration": 11.838854,
+      "beats": [
+        {
+          "id": "06-a",
+          "text": "When an advance reaches the venue's own account, staff record its mode and UTR; Mantapa never moves money.",
+          "start": 58.26579299999999,
+          "end": 64.18521999999999,
+          "estimated": true,
+          "onScreen": "bullets"
+        },
+        {
+          "id": "06-b",
+          "text": "The accountant verifies it, a receipt voucher follows, and the held date becomes an inked booking.",
+          "start": 64.18521999999999,
+          "end": 70.10464699999999,
+          "estimated": true,
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "kind": "feature",
+      "counter": "07 / 08",
+      "route": "/app/vendors",
+      "start": 70.75464699999999,
+      "end": 81.548897,
+      "audioStart": 70.75464699999999,
+      "audioDuration": 10.79425,
+      "beats": [
+        {
+          "id": "07-a",
+          "text": "Invite caterers, decor teams and photographers from the event workspace; each vendor can accept the request.",
+          "start": 70.75464699999999,
+          "end": 76.151772,
+          "estimated": true,
+          "onScreen": "headline"
+        },
+        {
+          "id": "07-b",
+          "text": "Shares and commission stay on a ledger and statement; vendor payments remain outside the system.",
+          "start": 76.151772,
+          "end": 81.548897,
+          "estimated": true,
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "kind": "feature",
+      "counter": "08 / 08",
+      "route": "/app/reports",
+      "start": 82.198897,
+      "end": 91.600335,
+      "audioStart": 82.198897,
+      "audioDuration": 9.401438,
+      "beats": [
+        {
+          "id": "08-a",
+          "text": "On event day, the run sheet, checklists and readings keep the team aligned.",
+          "start": 82.198897,
+          "end": 86.89961600000001,
+          "estimated": true,
+          "onScreen": "headline"
+        },
+        {
+          "id": "08-b",
+          "text": "Finish with deposit settlement, the final invoice, and reports for occupancy, dues and collections.",
+          "start": 86.89961600000001,
+          "end": 91.600335,
+          "estimated": true,
+          "onScreen": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "kind": "outro",
+      "counter": "",
+      "route": null,
+      "start": 92.250335,
+      "end": 101.949606,
+      "audioStart": 92.250335,
+      "audioDuration": 9.699271,
+      "beats": [
+        {
+          "id": "09-a",
+          "text": "Designed and developed by MyDesignNexus.",
+          "start": 92.250335,
+          "end": 97.09997050000001,
+          "estimated": true,
+          "onScreen": "credit"
+        },
+        {
+          "id": "09-b",
+          "text": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+          "start": 97.09997050000001,
+          "end": 101.949606,
+          "estimated": true,
+          "onScreen": "contact"
+        }
+      ]
+    }
+  ]
+}

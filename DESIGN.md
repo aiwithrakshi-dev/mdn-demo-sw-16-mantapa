@@ -1,0 +1,8 @@
+<!-- Mantapa · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ -->
+# Pencil and ink
+
+All surfaces use the user-specified cream, kumkum, graphite blue, forest green and marigold tokens. Light: bg #FAF7F2, surface #FFFFFF, surface-2 #F2ECE2, line #DED5C8, ink #1D1713, ink-2 #5F554B, primary #8C1D2E, hold #3C5A8A, free #2E7D4F, blocked #77706A, marigold #C77A00, danger #B42318, info #2F6B73. Dark values follow Section 6.2. Fraunces 600/700 for display and titles; Manrope 400–800 for UI; IBM Plex Mono for references. Headlines balance, body text is 15/24. Spacing rhythm: 4,8,12,16,20,24,32,40,56,80. Radius: 4,8,14. Fields 40px, phone controls >=44px. Cards are white with hairlines; elevated media use layered neutral shadows.
+
+Landing: restrained horizontal navigation, left-aligned editorial hero and isometric hall on the right. The headline is exactly “Every date, advance and invoice in one calendar.” Primary CTA opens live-calendar simulator. Film follows hero without intervening section. Calendar preview uses real endpoint values, no client business fixtures. Sections alternate breathing room with meaningful product proof. No fake metrics, testimonials or customer logos. Staff: quiet sidebar, useful summaries and dense calendar with labelled patterned slots. Portals single-column, mobile-first.
+
+GSAP durations .1/.18/.3/.5; hero .9–1.2. Entrance uses power3.out and at most 12px movement. Reduced motion is instant. Credit is visible in every shell; own public pages also show exact WhatsApp contact; family/vendor/venue pages show only small attribution. Holds use hatching plus text/icon; booking is solid kumkum; free outline; blocks crosshatch.

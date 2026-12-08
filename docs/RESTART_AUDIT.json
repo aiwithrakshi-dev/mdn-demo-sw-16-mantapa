@@ -1,0 +1,24 @@
+{
+  "measuredAt": "2026-12-04T15:30:47.319Z",
+  "runtimeGeneration": 6,
+  "scope": "Four retained fictional fixture readbacks, not every mutation or downtime-expiry test.",
+  "rows": [
+    {
+      "name": "persisted document readable after managed generation6 restart",
+      "passed": true
+    },
+    {
+      "name": "accepted private quote survives restart",
+      "passed": true
+    },
+    {
+      "name": "linked booking survives restart",
+      "passed": true
+    },
+    {
+      "name": "private stored PDF unchanged after restart",
+      "passed": true,
+      "sha256": "9e30e43cbfae611798a89c11fd09e6b8e637320ce8efd912ccac5b19a35d1a9a"
+    }
+  ]
+}

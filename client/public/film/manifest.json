@@ -1,0 +1,78 @@
+{
+  "status": "unaccepted-draft",
+  "duration": 101.95,
+  "fps": 30,
+  "poster": "/film/poster.jpg",
+  "mp4": "/film/mantapa-product-film-1080p.mp4",
+  "mp4_720": "/film/mantapa-product-film-720p.mp4",
+  "webm": "/film/mantapa-product-film-1080p.webm",
+  "captions": "/film/captions.en.vtt",
+  "chapters": "/film/chapters.vtt",
+  "transcript": "/film/transcript.md",
+  "clips": [
+    {
+      "id": "01",
+      "label": "01",
+      "start": 0,
+      "end": 11.142438,
+      "src": "/film/clips/01-intro.mp4"
+    },
+    {
+      "id": "02",
+      "label": "02",
+      "start": 11.792438,
+      "end": 21.890271,
+      "src": "/film/clips/02-feature.mp4"
+    },
+    {
+      "id": "03",
+      "label": "03",
+      "start": 22.540270999999997,
+      "end": 33.682708999999996,
+      "src": "/film/clips/03-feature.mp4"
+    },
+    {
+      "id": "04",
+      "label": "04",
+      "start": 34.332708999999994,
+      "end": 44.77875099999999,
+      "src": "/film/clips/04-feature.mp4"
+    },
+    {
+      "id": "05",
+      "label": "05",
+      "start": 45.42875099999999,
+      "end": 57.61579299999999,
+      "src": "/film/clips/05-feature.mp4"
+    },
+    {
+      "id": "06",
+      "label": "06",
+      "start": 58.26579299999999,
+      "end": 70.10464699999999,
+      "src": "/film/clips/06-feature.mp4"
+    },
+    {
+      "id": "07",
+      "label": "07",
+      "start": 70.75464699999999,
+      "end": 81.548897,
+      "src": "/film/clips/07-feature.mp4"
+    },
+    {
+      "id": "08",
+      "label": "08",
+      "start": 82.198897,
+      "end": 91.600335,
+      "src": "/film/clips/08-feature.mp4"
+    },
+    {
+      "id": "09",
+      "label": "09",
+      "start": 92.250335,
+      "end": 101.949606,
+      "src": "/film/clips/09-outro.mp4"
+    }
+  ],
+  "note": "Measured production draft. UI/feature acceptance and word-level sync QA remain open."
+}
